@@ -1,0 +1,26 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.shafnir/source-guard",
+  "title": "Source Guard",
+  "description": "Verify citations, URLs and DOIs: fake sources, dead links and hidden prompt injection.",
+  "version": "1.0.0",
+  "websiteUrl": "https://apify.com/shafnir/source-guard",
+  "repository": {
+    "url": "https://github.com/shafnir/source-guard",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com/?tools=shafnir/source-guard",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Apify API token, for example 'Bearer <token>'. Optional when the client supports OAuth with Apify (recommended).",
+          "isRequired": false,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
